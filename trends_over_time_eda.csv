@@ -1,0 +1,1347 @@
+year,country_code,country_name,indicator_code,indicator_name,indicator_category,value,unit,reporting_status,data_origin
+2000,RWA,Rwanda,POP_TOTAL,Total population,Demographic,8000000.0,persons,Estimated,synthetic
+2001,RWA,Rwanda,POP_TOTAL,Total population,Demographic,8227030.0,persons,Estimated,synthetic
+2002,RWA,Rwanda,POP_TOTAL,Total population,Demographic,8388386.0,persons,Estimated,synthetic
+2003,RWA,Rwanda,POP_TOTAL,Total population,Demographic,,persons,Estimated,synthetic
+2004,RWA,Rwanda,POP_TOTAL,Total population,Demographic,8809181.0,persons,Estimated,synthetic
+2005,RWA,Rwanda,POP_TOTAL,Total population,Demographic,9019109.0,persons,Reported,synthetic
+2006,RWA,Rwanda,POP_TOTAL,Total population,Demographic,9255921.0,persons,Reported,synthetic
+2007,RWA,Rwanda,POP_TOTAL,Total population,Demographic,9489962.0,persons,Reported,synthetic
+2008,RWA,Rwanda,POP_TOTAL,Total population,Demographic,9733249.0,persons,Reported,synthetic
+2009,RWA,Rwanda,POP_TOTAL,Total population,Demographic,9938745.0,persons,Reported,synthetic
+2010,RWA,Rwanda,POP_TOTAL,Total population,Demographic,10208233.0,persons,Estimated,synthetic
+2011,RWA,Rwanda,POP_TOTAL,Total population,Demographic,10453476.0,persons,Reported,synthetic
+2012,RWA,Rwanda,POP_TOTAL,Total population,Demographic,10704923.0,persons,Reported,synthetic
+2013,RWA,Rwanda,POP_TOTAL,Total population,Demographic,10916922.0,persons,Reported,synthetic
+2014,RWA,RWANDA,POP_TOTAL,Total population,Demographic,11303329.0,persons,Reported,synthetic
+2015,RWA,Rwanda,POP_TOTAL,Total population,Demographic,11553641.0,persons,Reported,synthetic
+2016,RWA,Rwanda,POP_TOTAL,Total population,Demographic,11856798.0,persons,Reported,synthetic
+2017,RWA,Rwanda,POP_TOTAL,Total population,Demographic,12148.2,persons,Reported,synthetic
+2018,RWA,Rwanda,POP_TOTAL,Total population,Demographic,12521183.0,persons,Estimated,synthetic
+2019,RWA,Rwanda,POP_TOTAL,Total population,Demographic,12851782.0,persons,Reported,synthetic
+2020,RWA,Rwanda,POP_TOTAL,Total population,Demographic,13143264.0,persons,Reported,synthetic
+2021,RWA,Rwanda,POP_TOTAL,Total population,Demographic,13520749.0,persons,Reported,synthetic
+2022,RWA,Rwanda,POP_TOTAL,Total population,Demographic,13864053.0,persons,Reported,synthetic
+2023,RWA,Rwanda,POP_TOTAL,Total population,Demographic,14243056.0,persons,Reported,synthetic
+2000,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,250.0,current US$,Estimated,synthetic
+2001,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,274.1,current US$,Estimated,synthetic
+2002,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,284.7,current US$,Estimated,synthetic
+2003,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,307.8,current US$,Estimated,synthetic
+2004,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,312.3,current US$,Estimated,synthetic
+2005,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,319.6,current US$,Reported,synthetic
+2006,RWA,Rwanda ,GDP_PER_CAPITA,GDP per capita,Economic,336.5,current US$,Reported,synthetic
+2007,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,370.6,current US$,Reported,synthetic
+2008,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,373.0,current US$,Reported,synthetic
+2009,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,401.9,current US$,Reported,synthetic
+2010,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,404.9,current US$,Reported,synthetic
+2011,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,418.0,current US$,Reported,synthetic
+2012,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,432.3,current US$,Reported,synthetic
+2013,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,435.5,current US$,Reported,synthetic
+2014,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,457.1,current US$,Estimated,synthetic
+2015,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,474.2,current US$,Estimated,synthetic
+2016,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,501.0,current US$,Reported,synthetic
+2017,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,497.6,current US$,Reported,synthetic
+2018,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,520.6,current US$,Reported,synthetic
+2019,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,554.3,current US$,Reported,synthetic
+2020,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,572.4,current US$,Reported,synthetic
+2021,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,595.9,current US$,Reported,synthetic
+2022,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,609.1,current US$,Reported,synthetic
+2023,RWA,Rwanda,GDP_PER_CAPITA,GDP per capita,Economic,646.0,current US$,Reported,synthetic
+2000,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.8,years,Estimated,synthetic
+2001,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.9,years,Estimated,synthetic
+2002,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.4,years,Estimated,synthetic
+2003,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.4,years,Estimated,synthetic
+2004,RWA,RWANDA,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.0,years,Estimated,synthetic
+2005,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.8,years,Reported,synthetic
+2006,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.8,years,Reported,synthetic
+2007,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.2,years,Estimated,synthetic
+2008,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.0,years,Reported,synthetic
+2009,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.9,years,Reported,synthetic
+2010,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.8,years,Reported,synthetic
+2011,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.5,years,Reported,synthetic
+2011,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.5,years,Reported,synthetic
+2012,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.1,years,Reported,synthetic
+2013,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.6,years,Reported,synthetic
+2014,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.5,years,Reported,synthetic
+2015,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.2,years,Reported,synthetic
+2016,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.4,years,Reported,synthetic
+2017,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Estimated,synthetic
+2018,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.5,years,Reported,synthetic
+2019,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.0,years,Reported,synthetic
+2020,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.1,years,Reported,synthetic
+2021,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.3,years,Reported,synthetic
+2022,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Reported,synthetic
+2023,RWA,Rwanda,LIFE_EXPECTANCY,Life expectancy at birth,Health,62.0,years,Estimated,synthetic
+2000,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,1.0,% of population,Estimated,synthetic
+2001,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,5.1,% of population,Estimated,synthetic
+2002,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.9,% of population,Estimated,synthetic
+2003,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.6,% of population,Estimated,synthetic
+2004,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,15.6,% of population,Estimated,synthetic
+2005,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.7,% of population,Reported,synthetic
+2006,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,19.5,% of population,Reported,synthetic
+2007,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,20.8,% of population,Estimated,synthetic
+2008,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.2,% of population,Estimated,synthetic
+2009,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,,% of population,Estimated,synthetic
+2010,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,31.3,% of population,Reported,synthetic
+2011,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,31.8,% of population,Reported,synthetic
+2012,RWA,Rwanda ,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.2,% of population,Reported,synthetic
+2013,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,34.2,% of population,Reported,synthetic
+2014,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,36.3,% of population,Reported,synthetic
+2015,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,35.8,% of population,Reported,synthetic
+2016,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,36.2,% of population,Reported,synthetic
+2016,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,36.2,% of population,Reported,synthetic
+2017,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,39.9,% of population,Reported,synthetic
+2018,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,38.4,% of population,Reported,synthetic
+2019,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,39.2,% of population,Reported,synthetic
+2020,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,42.9,% of population,Reported,synthetic
+2021,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,45.3,% of population,Reported,synthetic
+2022,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,46.8,% of population,Estimated,synthetic
+2023,RWA,Rwanda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,47.0,% of population,Estimated,synthetic
+2000,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1322.0,kg per hectare,Estimated,synthetic
+2001,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1368.0,kg per hectare,Estimated,synthetic
+2002,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1455.0,kg per hectare,Estimated,synthetic
+2003,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1697.0,kg per hectare,Estimated,synthetic
+2004,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1578.0,kg per hectare,Estimated,synthetic
+2005,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1571.0,kg per hectare,Reported,synthetic
+2006,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1271.0,kg per hectare,Reported,synthetic
+2007,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1347.0,kg per hectare,Reported,synthetic
+2008,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1259.0,kg per hectare,Reported,synthetic
+2009,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1378.0,kg per hectare,Reported,synthetic
+2010,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1365.0,kg per hectare,Reported,synthetic
+2011,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1557.0,kg per hectare,Reported,synthetic
+2012,RWA,Rwanda ,MAIZE_YIELD,Maize yield,Agriculture,1506.0,kg per hectare,Reported,synthetic
+2013,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1784.0,kg per hectare,Estimated,synthetic
+2014,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1265.0,kg per hectare,Reported,synthetic
+2015,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1401.0,kg per hectare,Reported,synthetic
+2016,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1252.0,kg per hectare,Reported,synthetic
+2017,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1411.0,kg per hectare,Estimated,synthetic
+2018,RWA,Rwanda ,MAIZE_YIELD,Maize yield,Agriculture,1523.0,kg per hectare,Reported,synthetic
+2019,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1692.0,kg per hectare,Reported,synthetic
+2020,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1751.0,kg per hectare,Reported,synthetic
+2021,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1948.0,kg per hectare,Reported,synthetic
+2022,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1671.0,kg per hectare,Reported,synthetic
+2023,RWA,Rwanda,MAIZE_YIELD,Maize yield,Agriculture,1567.0,kg per hectare,Reported,synthetic
+2000,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,91.5,% gross,Estimated,synthetic
+2001,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,101.7,% gross,Estimated,synthetic
+2002,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,105.5,% gross,Estimated,synthetic
+2003,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.6,% gross,Estimated,synthetic
+2004,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,110.9,% gross,Estimated,synthetic
+2005,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,111.1,% gross,Estimated,synthetic
+2006,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,113.5,% gross,Reported,synthetic
+2007,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,114.0,% gross,Reported,synthetic
+2008,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,112.6,% gross,Reported,synthetic
+2009,RWA,RWANDA,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.8,% gross,Reported,synthetic
+2010,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,119.0,% gross,Reported,synthetic
+2011,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.0,% gross,Reported,synthetic
+2012,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,117.7,% gross,Estimated,synthetic
+2013,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,123.9,% gross,Reported,synthetic
+2014,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.1,% gross,Reported,synthetic
+2015,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,111.9,% gross,Estimated,synthetic
+2016,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,123.7,% gross,Reported,synthetic
+2017,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,120.8,% gross,Reported,synthetic
+2018,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,121.2,% gross,Reported,synthetic
+2019,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,116.4,% gross,Reported,synthetic
+2020,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.6,% gross,Estimated,synthetic
+2021,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,125.6,% gross,Reported,synthetic
+2022,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.0,% gross,Estimated,synthetic
+2023,RWA,Rwanda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.0,% gross,Reported,synthetic
+2000,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,14.6,% of total population,Estimated,synthetic
+2001,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,14.7,% of total population,Estimated,synthetic
+2002,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,14.9,% of total population,Estimated,synthetic
+2003,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,15.5,% of total population,Estimated,synthetic
+2004,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,15.8,% of total population,Estimated,synthetic
+2005,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,16.8,% of total population,Estimated,synthetic
+2006,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,16.9,% of total population,Reported,synthetic
+2007,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,17.2,% of total population,Reported,synthetic
+2008,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,17.6,% of total population,Reported,synthetic
+2009,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,18.1,% of total population,Reported,synthetic
+2010,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,18.1,% of total population,Estimated,synthetic
+2011,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,19.1,% of total population,Reported,synthetic
+2012,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,19.4,% of total population,Reported,synthetic
+2013,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,19.2,% of total population,Reported,synthetic
+2014,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,20.3,% of total population,Reported,synthetic
+2015,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,20.6,% of total population,Estimated,synthetic
+2016,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,21.6,% of total population,Reported,synthetic
+2017,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,21.5,% of total population,Reported,synthetic
+2018,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,22.1,% of total population,Estimated,synthetic
+2019,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,22.6,% of total population,Reported,synthetic
+2020,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,23.2,% of total population,Reported,synthetic
+2021,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,23.5,% of total population,Reported,synthetic
+2022,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,24.4,% of total population,Reported,synthetic
+2023,RWA,Rwanda,URBAN_POP_SHARE,Urban population share,Demographic,24.4,% of total population,Reported,synthetic
+2000,KEN,Kenya,POP_TOTAL,Total population,Demographic,31000000.0,persons,Estimated,synthetic
+2001,KEN,Kenya,POP_TOTAL,Total population,Demographic,31726774.0,persons,Estimated,synthetic
+2002,KEN,Kenya,POP_TOTAL,Total population,Demographic,32602174.0,persons,Estimated,synthetic
+2003,KEN,Kenya,POP_TOTAL,Total population,Demographic,33441304.0,persons,Estimated,synthetic
+2004,KEN,Kenya,POP_TOTAL,Total population,Demographic,34291259.0,persons,Estimated,synthetic
+2005,KEN,Kenya,POP_TOTAL,Total population,Demographic,35197801.0,persons,Reported,synthetic
+2006,KEN,Kenya,POP_TOTAL,Total population,Demographic,35995765.0,persons,Reported,synthetic
+2007,KEN,Kenya,POP_TOTAL,Total population,Demographic,37022638.0,persons,Reported,synthetic
+2008,KEN,Kenya,POP_TOTAL,Total population,Demographic,37832835.0,persons,Reported,synthetic
+2009,KEN,Kenya,POP_TOTAL,Total population,Demographic,38804159.0,persons,Reported,synthetic
+2010,KEN,Kenya,POP_TOTAL,Total population,Demographic,39670130.0,persons,Reported,synthetic
+2011,KEN,Kenya,POP_TOTAL,Total population,Demographic,40580420.0,persons,Reported,synthetic
+2012,KEN,Kenya,POP_TOTAL,Total population,Demographic,41596817.0,persons,Reported,synthetic
+2013,KEN,Kenya,POP_TOTAL,Total population,Demographic,42841637.0,persons,Reported,synthetic
+2014,KEN,Kenya,POP_TOTAL,Total population,Demographic,44060860.0,persons,Reported,synthetic
+2015,KEN,Kenya,POP_TOTAL,Total population,Demographic,45442432.0,persons,Reported,synthetic
+2016,KEN,Kenya,POP_TOTAL,Total population,Demographic,46817978.0,persons,Reported,synthetic
+2017,KEN,Kenya,POP_TOTAL,Total population,Demographic,47913720.0,persons,Reported,synthetic
+2018,KEN,Kenya,POP_TOTAL,Total population,Demographic,49238971.0,persons,Reported,synthetic
+2019,KEN,Kenya,POP_TOTAL,Total population,Demographic,50428029.0,persons,Reported,synthetic
+2020,KEN,Kenya,POP_TOTAL,Total population,Demographic,51731618.0,persons,Reported,synthetic
+2021,KEN,Kenya,POP_TOTAL,Total population,Demographic,52745295.0,persons,Reported,synthetic
+2022,KEN,Kenya,POP_TOTAL,Total population,Demographic,54262359.0,persons,Estimated,synthetic
+2023,KEN,Kenya,POP_TOTAL,Total population,Demographic,55683207.0,persons,Reported,synthetic
+2000,KEN,kenya,GDP_PER_CAPITA,GDP per capita,Economic,450.0,current US$,Estimated,synthetic
+2001,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,476.6,current US$,Estimated,synthetic
+2002,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,494.7,current US$,Estimated,synthetic
+2003,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,513.8,current US$,Estimated,synthetic
+2004,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,532.9,current US$,Estimated,synthetic
+2005,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,575.2,current US$,Reported,synthetic
+2006,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,603.1,current US$,Reported,synthetic
+2007,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,584.5,current US$,Reported,synthetic
+2008,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,577.8,current US$,Reported,synthetic
+2009,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,,current US$,Reported,synthetic
+2010,KEN,kenya,GDP_PER_CAPITA,GDP per capita,Economic,607.6,current US$,Estimated,synthetic
+2011,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,630.9,current US$,Reported,synthetic
+2012,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,671.5,current US$,Reported,synthetic
+2013,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,704.8,current US$,Reported,synthetic
+2014,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,767.9,current US$,Reported,synthetic
+2015,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,783.3,current US$,Estimated,synthetic
+2016,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,837.0,current US$,Reported,synthetic
+2017,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,862.7,current US$,Reported,synthetic
+2018,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,847.6,current US$,Reported,synthetic
+2019,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,884.3,current US$,Reported,synthetic
+2020,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,872.0,current US$,Estimated,synthetic
+2021,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,861.7,current US$,Reported,synthetic
+2022,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,907.5,current US$,Reported,synthetic
+2023,KEN,Kenya,GDP_PER_CAPITA,GDP per capita,Economic,991.6,current US$,Reported,synthetic
+2000,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.0,years,Estimated,synthetic
+2001,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.7,years,Estimated,synthetic
+2002,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.0,years,Estimated,synthetic
+2003,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.8,years,Estimated,synthetic
+2004,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.7,years,Estimated,synthetic
+2005,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.4,years,Reported,synthetic
+2006,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.0,years,Reported,synthetic
+2007,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.6,years,Reported,synthetic
+2008,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.6,years,Reported,synthetic
+2009,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.2,years,Reported,synthetic
+2010,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.2,years,Reported,synthetic
+2011,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.7,years,Estimated,synthetic
+2012,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.4,years,Reported,synthetic
+2013,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.2,years,Estimated,synthetic
+2014,KEN,kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.9,years,Estimated,synthetic
+2015,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.5,years,Reported,synthetic
+2016,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.0,years,Reported,synthetic
+2017,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.4,years,Estimated,synthetic
+2018,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.3,years,Reported,synthetic
+2019,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.1,years,Estimated,synthetic
+2020,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.7,years,Reported,synthetic
+2021,KEN,kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.8,years,Reported,synthetic
+2022,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Reported,synthetic
+2023,KEN,Kenya,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.4,years,Reported,synthetic
+2000,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.9,% of population,Estimated,synthetic
+2001,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.3,% of population,Estimated,synthetic
+2002,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,19.2,% of population,Estimated,synthetic
+2003,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,21.9,% of population,Estimated,synthetic
+2004,KEN,kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.0,% of population,Estimated,synthetic
+2005,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.1,% of population,Reported,synthetic
+2006,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,28.1,% of population,Reported,synthetic
+2007,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,30.7,% of population,Reported,synthetic
+2008,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,31.2,% of population,Estimated,synthetic
+2009,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.8,% of population,Estimated,synthetic
+2010,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,35.4,% of population,Reported,synthetic
+2011,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,37.1,% of population,Reported,synthetic
+2012,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,36.7,% of population,Reported,synthetic
+2013,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,39.2,% of population,Reported,synthetic
+2014,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,41.6,% of population,Estimated,synthetic
+2015,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,42.5,% of population,Reported,synthetic
+2016,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,46.3,% of population,Reported,synthetic
+2017,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,46.2,% of population,Reported,synthetic
+2018,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,46.1,% of population,Reported,synthetic
+2019,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,48.7,% of population,Reported,synthetic
+2020,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,49.9,% of population,Reported,synthetic
+2021,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,47.5,% of population,Reported,synthetic
+2022,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,52.4,% of population,Reported,synthetic
+2023,KEN,Kenya,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,52.0,% of population,Estimated,synthetic
+2000,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2023.0,kg per hectare,Estimated,synthetic
+2001,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1661.0,kg per hectare,Estimated,synthetic
+2002,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1792.0,kg per hectare,Estimated,synthetic
+2003,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1645.0,kg per hectare,Estimated,synthetic
+2004,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1611.0,kg per hectare,Estimated,synthetic
+2005,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1445.0,kg per hectare,Reported,synthetic
+2006,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1909.0,kg per hectare,Reported,synthetic
+2007,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1616.0,kg per hectare,Reported,synthetic
+2008,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1570.0,kg per hectare,Reported,synthetic
+2009,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1597.0,kg per hectare,Estimated,synthetic
+2010,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2053.0,kg per hectare,Reported,synthetic
+2011,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1552.0,kg per hectare,Reported,synthetic
+2012,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1836.0,kg per hectare,Reported,synthetic
+2013,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2149.0,kg per hectare,Reported,synthetic
+2014,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1649.0,kg per hectare,Reported,synthetic
+2015,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2135.0,kg per hectare,Reported,synthetic
+2016,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2174.0,kg per hectare,Reported,synthetic
+2017,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1789.0,kg per hectare,Estimated,synthetic
+2018,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2165.0,kg per hectare,Reported,synthetic
+2019,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,2125.0,kg per hectare,Reported,synthetic
+2020,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1913.0,kg per hectare,Reported,synthetic
+2021,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1931.0,kg per hectare,Reported,synthetic
+2022,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1897.0,kg per hectare,Reported,synthetic
+2023,KEN,Kenya,MAIZE_YIELD,Maize yield,Agriculture,1958.0,kg per hectare,Reported,synthetic
+2000,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,85.9,% gross,Estimated,synthetic
+2001,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.8,% gross,Estimated,synthetic
+2002,KEN,kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.4,% gross,Estimated,synthetic
+2003,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,107.1,% gross,Estimated,synthetic
+2004,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,103.1,% gross,Estimated,synthetic
+2005,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,107.3,% gross,Reported,synthetic
+2006,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,101.3,% gross,Reported,synthetic
+2007,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,106.7,% gross,Reported,synthetic
+2008,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,107.4,% gross,Reported,synthetic
+2009,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,109.5,% gross,Reported,synthetic
+2010,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,107.5,% gross,Reported,synthetic
+2011,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.2,% gross,Reported,synthetic
+2012,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,110.2,% gross,Reported,synthetic
+2013,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,110.0,% gross,Reported,synthetic
+2014,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,117.6,% gross,Reported,synthetic
+2015,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,114.1,% gross,Estimated,synthetic
+2016,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,112.6,% gross,Reported,synthetic
+2017,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,112.5,% gross,Estimated,synthetic
+2018,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,118.8,% gross,Reported,synthetic
+2019,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,115.7,% gross,Reported,synthetic
+2020,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,117.0,% gross,Estimated,synthetic
+2021,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,113.1,% gross,Reported,synthetic
+2022,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,113.1,% gross,Reported,synthetic
+2023,KEN,Kenya,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Reported,synthetic
+2000,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,31.8,% of total population,Estimated,synthetic
+2001,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,32.8,% of total population,Estimated,synthetic
+2002,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,32.9,% of total population,Estimated,synthetic
+2003,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,33.5,% of total population,Estimated,synthetic
+2004,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,33.7,% of total population,Estimated,synthetic
+2005,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,33.9,% of total population,Reported,synthetic
+2006,KEN,kenya,URBAN_POP_SHARE,Urban population share,Demographic,34.3,% of total population,Reported,synthetic
+2007,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,35.0,% of total population,Reported,synthetic
+2008,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,35.4,% of total population,Estimated,synthetic
+2009,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,35.2,% of total population,Reported,synthetic
+2010,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,36.3,% of total population,Reported,synthetic
+2011,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,36.8,% of total population,Reported,synthetic
+2012,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,37.6,% of total population,Estimated,synthetic
+2013,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,36.7,% of total population,Reported,synthetic
+2014,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,37.7,% of total population,Estimated,synthetic
+2015,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,38.1,% of total population,Reported,synthetic
+2016,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,38.6,% of total population,Reported,synthetic
+2017,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,38.2,% of total population,Reported,synthetic
+2018,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,39.0,% of total population,Reported,synthetic
+2019,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,39.4,% of total population,Reported,synthetic
+2020,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,40.1,% of total population,Reported,synthetic
+2021,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,41.1,% of total population,Reported,synthetic
+2022,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,40.9,% of total population,Reported,synthetic
+2023,KEN,Kenya,URBAN_POP_SHARE,Urban population share,Demographic,40.8,% of total population,Reported,synthetic
+2000,UGA,Uganda,POP_TOTAL,Total population,Demographic,24000000.0,persons,Estimated,synthetic
+2001,UGA,Uganda,POP_TOTAL,Total population,Demographic,24899785.0,persons,Estimated,synthetic
+2002,UGA,Uganda,POP_TOTAL,Total population,Demographic,25780812.0,persons,Estimated,synthetic
+2003,UGA,Uganda,POP_TOTAL,Total population,Demographic,26611354.0,persons,Estimated,synthetic
+2004,UGA,Uganda,POP_TOTAL,Total population,Demographic,27579527.0,persons,Estimated,synthetic
+2005,UGA,Uganda,POP_TOTAL,Total population,Demographic,28634638.0,persons,Reported,synthetic
+2006,UGA,Uganda,POP_TOTAL,Total population,Demographic,29550583.0,persons,Reported,synthetic
+2007,UGA,Uganda,POP_TOTAL,Total population,Demographic,30734122.0,persons,Reported,synthetic
+2008,UGA,Uganda,POP_TOTAL,Total population,Demographic,31811337.0,persons,Reported,synthetic
+2009,UGA,Uganda,POP_TOTAL,Total population,Demographic,32822188.0,persons,Reported,synthetic
+2010,UGA,Uganda,POP_TOTAL,Total population,Demographic,33995990.0,persons,Reported,synthetic
+2011,UGA,Uganda,POP_TOTAL,Total population,Demographic,35360070.0,persons,Reported,synthetic
+2012,UGA,Uganda,POP_TOTAL,Total population,Demographic,36474608.0,persons,Reported,synthetic
+2013,UGA,Uganda,POP_TOTAL,Total population,Demographic,38005426.0,persons,Reported,synthetic
+2014,UGA,Uganda,POP_TOTAL,Total population,Demographic,39373048.0,persons,Reported,synthetic
+2015,UGA,Uganda,POP_TOTAL,Total population,Demographic,40687650.0,persons,Reported,synthetic
+2016,UGA,Uganda,POP_TOTAL,Total population,Demographic,41977045.0,persons,Reported,synthetic
+2017,UGA,Uganda,POP_TOTAL,Total population,Demographic,43350604.0,persons,Reported,synthetic
+2018,UGA,Uganda,POP_TOTAL,Total population,Demographic,44757.3,persons,Reported,synthetic
+2019,UGA,Uganda,POP_TOTAL,Total population,Demographic,46435095.0,persons,Reported,synthetic
+2020,UGA,Uganda,POP_TOTAL,Total population,Demographic,47870735.0,persons,Reported,synthetic
+2021,UGA,Uganda,POP_TOTAL,Total population,Demographic,49245201.0,persons,Reported,synthetic
+2022,UGA,Uganda,POP_TOTAL,Total population,Demographic,50874077.0,persons,Reported,synthetic
+2023,UGA,Uganda,POP_TOTAL,Total population,Demographic,52609105.0,persons,Reported,synthetic
+2000,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,300.0,current US$,Estimated,synthetic
+2001,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,313.3,current US$,Estimated,synthetic
+2002,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,307.0,current US$,Estimated,synthetic
+2003,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,319.7,current US$,Estimated,synthetic
+2004,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,314.0,current US$,Estimated,synthetic
+2005,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,315.7,current US$,Reported,synthetic
+2006,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,319.9,current US$,Reported,synthetic
+2007,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,330.5,current US$,Reported,synthetic
+2008,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,335.2,current US$,Estimated,synthetic
+2009,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,350.9,current US$,Reported,synthetic
+2010,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,371.6,current US$,Reported,synthetic
+2011,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,386.3,current US$,Estimated,synthetic
+2012,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,385.6,current US$,Estimated,synthetic
+2013,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,392.8,current US$,Estimated,synthetic
+2014,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,396.0,current US$,Reported,synthetic
+2015,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,407.2,current US$,Reported,synthetic
+2016,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,415.7,current US$,Reported,synthetic
+2017,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,424.2,current US$,Reported,synthetic
+2018,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,429.2,current US$,Reported,synthetic
+2019,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,439.9,current US$,Estimated,synthetic
+2020,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,414.6,current US$,Estimated,synthetic
+2021,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,409.5,current US$,Reported,synthetic
+2022,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,412.9,current US$,Reported,synthetic
+2023,UGA,Uganda,GDP_PER_CAPITA,GDP per capita,Economic,416.1,current US$,Reported,synthetic
+2000,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.2,years,Estimated,synthetic
+2001,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.6,years,Estimated,synthetic
+2002,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Estimated,synthetic
+2003,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.7,years,Estimated,synthetic
+2004,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.5,years,Estimated,synthetic
+2005,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.5,years,Reported,synthetic
+2006,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.3,years,Reported,synthetic
+2007,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.2,years,Reported,synthetic
+2008,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.8,years,Reported,synthetic
+2009,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.0,years,Estimated,synthetic
+2010,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.2,years,Reported,synthetic
+2011,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.7,years,Reported,synthetic
+2012,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.4,years,Reported,synthetic
+2013,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.9,years,Reported,synthetic
+2014,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.4,years,Reported,synthetic
+2015,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.7,years,Reported,synthetic
+2016,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.6,years,Reported,synthetic
+2017,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.8,years,Reported,synthetic
+2018,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.2,years,Estimated,synthetic
+2019,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.8,years,Reported,synthetic
+2020,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.9,years,Estimated,synthetic
+2021,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Reported,synthetic
+2022,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.4,years,Reported,synthetic
+2023,UGA,Uganda,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.6,years,Reported,synthetic
+2000,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,4.2,% of population,Estimated,synthetic
+2001,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.2,% of population,Estimated,synthetic
+2002,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.9,% of population,Estimated,synthetic
+2003,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,12.0,% of population,Estimated,synthetic
+2004,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,12.9,% of population,Estimated,synthetic
+2005,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.5,% of population,Reported,synthetic
+2006,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.2,% of population,Reported,synthetic
+2007,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.9,% of population,Reported,synthetic
+2008,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.5,% of population,Reported,synthetic
+2008,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.5,% of population,Reported,synthetic
+2009,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,20.9,% of population,Reported,synthetic
+2010,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,22.2,% of population,Estimated,synthetic
+2011,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.8,% of population,Estimated,synthetic
+2012,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.5,% of population,Reported,synthetic
+2013,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.1,% of population,Reported,synthetic
+2014,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,,% of population,Reported,synthetic
+2015,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,29.1,% of population,Reported,synthetic
+2016,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,28.2,% of population,Reported,synthetic
+2017,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,27.4,% of population,Reported,synthetic
+2018,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,30.5,% of population,Reported,synthetic
+2019,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,30.7,% of population,Reported,synthetic
+2020,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.3,% of population,Estimated,synthetic
+2021,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.5,% of population,Estimated,synthetic
+2021,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.5,% of population,Estimated,synthetic
+2022,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,34.9,% of population,Reported,synthetic
+2023,UGA,Uganda,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,36.7,% of population,Reported,synthetic
+2000,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Estimated,synthetic
+2001,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1971.0,kg per hectare,Estimated,synthetic
+2002,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1541.0,kg per hectare,Estimated,synthetic
+2003,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1874.0,kg per hectare,Estimated,synthetic
+2004,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2718.0,kg per hectare,Estimated,synthetic
+2005,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2114.0,kg per hectare,Reported,synthetic
+2006,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2351.0,kg per hectare,Reported,synthetic
+2007,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1909.0,kg per hectare,Reported,synthetic
+2008,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2190.0,kg per hectare,Reported,synthetic
+2009,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2143.0,kg per hectare,Reported,synthetic
+2010,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2419.0,kg per hectare,Reported,synthetic
+2011,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2215.0,kg per hectare,Reported,synthetic
+2012,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2356.0,kg per hectare,Reported,synthetic
+2013,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1787.0,kg per hectare,Reported,synthetic
+2014,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1925.0,kg per hectare,Reported,synthetic
+2015,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,1973.0,kg per hectare,Reported,synthetic
+2016,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2559.0,kg per hectare,Reported,synthetic
+2017,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Reported,synthetic
+2018,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2629.0,kg per hectare,Reported,synthetic
+2019,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2289.0,kg per hectare,Estimated,synthetic
+2020,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2189.0,kg per hectare,Reported,synthetic
+2021,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2309.0,kg per hectare,Reported,synthetic
+2022,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2189.0,kg per hectare,Estimated,synthetic
+2023,UGA,Uganda,MAIZE_YIELD,Maize yield,Agriculture,2298.0,kg per hectare,Reported,synthetic
+2000,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.8,% gross,Estimated,synthetic
+2001,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,105.6,% gross,Estimated,synthetic
+2002,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,113.7,% gross,Estimated,synthetic
+2003,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,121.8,% gross,Estimated,synthetic
+2004,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,121.3,% gross,Estimated,synthetic
+2005,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,123.5,% gross,Reported,synthetic
+2006,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,127.7,% gross,Estimated,synthetic
+2007,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,120.7,% gross,Reported,synthetic
+2008,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,129.2,% gross,Reported,synthetic
+2009,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,132.7,% gross,Reported,synthetic
+2010,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,132.5,% gross,Reported,synthetic
+2011,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,130.9,% gross,Reported,synthetic
+2012,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,131.5,% gross,Estimated,synthetic
+2013,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Reported,synthetic
+2014,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,127.1,% gross,Reported,synthetic
+2015,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,130.0,% gross,Estimated,synthetic
+2016,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,132.3,% gross,Reported,synthetic
+2017,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Reported,synthetic
+2018,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,134.4,% gross,Reported,synthetic
+2019,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,138.1,% gross,Reported,synthetic
+2020,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,135.4,% gross,Reported,synthetic
+2021,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,135.1,% gross,Reported,synthetic
+2022,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,130.4,% gross,Reported,synthetic
+2023,UGA,Uganda,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,137.3,% gross,Reported,synthetic
+2000,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,11.9,% of total population,Estimated,synthetic
+2001,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,13.2,% of total population,Estimated,synthetic
+2002,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,12.7,% of total population,Estimated,synthetic
+2003,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,12.3,% of total population,Estimated,synthetic
+2003,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,12.3,% of total population,Estimated,synthetic
+2004,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,13.5,% of total population,Estimated,synthetic
+2005,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,13.1,% of total population,Reported,synthetic
+2006,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,13.2,% of total population,Reported,synthetic
+2007,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,14.4,% of total population,Estimated,synthetic
+2008,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,13.7,% of total population,Reported,synthetic
+2009,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,14.3,% of total population,Reported,synthetic
+2010,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,15.0,% of total population,Estimated,synthetic
+2010,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,15.0,% of total population,Estimated,synthetic
+2011,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,15.2,% of total population,Reported,synthetic
+2012,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,16.2,% of total population,Reported,synthetic
+2013,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,15.0,% of total population,Reported,synthetic
+2014,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,17.1,% of total population,Reported,synthetic
+2015,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,16.5,% of total population,Reported,synthetic
+2016,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,16.9,% of total population,Reported,synthetic
+2017,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,16.5,% of total population,Reported,synthetic
+2018,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,17.4,% of total population,Estimated,synthetic
+2019,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,17.6,% of total population,Reported,synthetic
+2020,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,17.7,% of total population,Reported,synthetic
+2021,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,18.5,% of total population,Reported,synthetic
+2022,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,19.0,% of total population,Reported,synthetic
+2023,UGA,Uganda,URBAN_POP_SHARE,Urban population share,Demographic,19.2,% of total population,Reported,synthetic
+2000,TZA,Tanzania,POP_TOTAL,Total population,Demographic,34000000.0,persons,Estimated,synthetic
+2001,TZA,Tanzania,POP_TOTAL,Total population,Demographic,34784584.0,persons,Estimated,synthetic
+2002,TZA,Tanzania,POP_TOTAL,Total population,Demographic,35809431.0,persons,Estimated,synthetic
+2003,TZA,Tanzania,POP_TOTAL,Total population,Demographic,36973430.0,persons,Estimated,synthetic
+2004,TZA,Tanzania,POP_TOTAL,Total population,Demographic,37872665.0,persons,Estimated,synthetic
+2005,TZA,Tanzania,POP_TOTAL,Total population,Demographic,38982109.0,persons,Reported,synthetic
+2006,TZA,Tanzania,POP_TOTAL,Total population,Demographic,40180163.0,persons,Reported,synthetic
+2007,TZA,Tanzania,POP_TOTAL,Total population,Demographic,41237196.0,persons,Reported,synthetic
+2008,TZA,Tanzania,POP_TOTAL,Total population,Demographic,42581620.0,persons,Reported,synthetic
+2009,TZA,Tanzania,POP_TOTAL,Total population,Demographic,44031000.0,persons,Reported,synthetic
+2010,TZA,Tanzania,POP_TOTAL,Total population,Demographic,45689141.0,persons,Reported,synthetic
+2011,TZA,Tanzania,POP_TOTAL,Total population,Demographic,47116035.0,persons,Reported,synthetic
+2012,TZA,Tanzania,POP_TOTAL,Total population,Demographic,48349112.0,persons,Reported,synthetic
+2013,TZA,Tanzania,POP_TOTAL,Total population,Demographic,49923789.0,persons,Reported,synthetic
+2014,TZA,Tanzania,POP_TOTAL,Total population,Demographic,51284091.0,persons,Estimated,synthetic
+2015,TZA,Tanzania,POP_TOTAL,Total population,Demographic,53036160.0,persons,Reported,synthetic
+2016,TZA,Tanzania,POP_TOTAL,Total population,Demographic,54429629.0,persons,Reported,synthetic
+2017,TZA,Tanzania,POP_TOTAL,Total population,Demographic,56157090.0,persons,Reported,synthetic
+2018,TZA,Tanzania,POP_TOTAL,Total population,Demographic,57881319.0,persons,Reported,synthetic
+2019,TZA,Tanzania,POP_TOTAL,Total population,Demographic,59494300.0,persons,Reported,synthetic
+2020,TZA,Tanzania,POP_TOTAL,Total population,Demographic,61357008.0,persons,Reported,synthetic
+2021,TZA,Tanzania,POP_TOTAL,Total population,Demographic,63195134.0,persons,Reported,synthetic
+2022,TZA,Tanzania,POP_TOTAL,Total population,Demographic,65061910.0,persons,Reported,synthetic
+2023,TZA,Tanzania,POP_TOTAL,Total population,Demographic,67246484.0,persons,Reported,synthetic
+2000,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,380.0,current US$,Estimated,synthetic
+2001,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,409.9,current US$,Estimated,synthetic
+2002,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,431.2,current US$,Estimated,synthetic
+2003,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,461.5,current US$,Estimated,synthetic
+2004,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,457.5,current US$,Estimated,synthetic
+2005,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,456.4,current US$,Reported,synthetic
+2006,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,467.6,current US$,Reported,synthetic
+2007,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,508.4,current US$,Reported,synthetic
+2008,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,513.7,current US$,Reported,synthetic
+2009,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,546.5,current US$,Reported,synthetic
+2010,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,576.6,current US$,Reported,synthetic
+2011,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,589.3,current US$,Estimated,synthetic
+2012,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,645.4,current US$,Reported,synthetic
+2013,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,693.1,current US$,Reported,synthetic
+2014,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,707.0,current US$,Estimated,synthetic
+2015,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,715.7,current US$,Reported,synthetic
+2016,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,774.8,current US$,Reported,synthetic
+2017,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,761.9,current US$,Reported,synthetic
+2018,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,810.9,current US$,Reported,synthetic
+2019,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,813.0,current US$,Reported,synthetic
+2020,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,775.7,current US$,Reported,synthetic
+2021,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,776.0,current US$,Estimated,synthetic
+2022,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,801.1,current US$,Reported,synthetic
+2023,TZA,Tanzania,GDP_PER_CAPITA,GDP per capita,Economic,814.6,current US$,Reported,synthetic
+2000,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.2,years,Estimated,synthetic
+2001,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.4,years,Estimated,synthetic
+2002,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.3,years,Estimated,synthetic
+2003,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.8,years,Estimated,synthetic
+2004,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.1,years,Estimated,synthetic
+2005,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.5,years,Reported,synthetic
+2006,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.4,years,Reported,synthetic
+2007,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.7,years,Estimated,synthetic
+2008,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.0,years,Reported,synthetic
+2009,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.9,years,Reported,synthetic
+2010,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,999.0,years,Reported,synthetic
+2011,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.9,years,Estimated,synthetic
+2012,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.0,years,Reported,synthetic
+2013,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.3,years,Reported,synthetic
+2014,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.6,years,Reported,synthetic
+2015,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.5,years,Reported,synthetic
+2016,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.6,years,Reported,synthetic
+2017,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.5,years,Reported,synthetic
+2018,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.4,years,Reported,synthetic
+2019,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.9,years,Reported,synthetic
+2020,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.8,years,Reported,synthetic
+2021,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.3,years,Reported,synthetic
+2022,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.7,years,Reported,synthetic
+2023,TZA,Tanzania,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.6,years,Reported,synthetic
+2000,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.1,% of population,Estimated,synthetic
+2001,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,10.3,% of population,Estimated,synthetic
+2002,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,10.8,% of population,Estimated,synthetic
+2003,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.3,% of population,Estimated,synthetic
+2004,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,19.5,% of population,Estimated,synthetic
+2005,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.0,% of population,Reported,synthetic
+2006,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.8,% of population,Reported,synthetic
+2007,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,21.0,% of population,Reported,synthetic
+2008,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,23.7,% of population,Reported,synthetic
+2009,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,23.4,% of population,Reported,synthetic
+2010,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.5,% of population,Reported,synthetic
+2011,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,24.7,% of population,Reported,synthetic
+2012,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.1,% of population,Reported,synthetic
+2013,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,,% of population,Reported,synthetic
+2014,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,,% of population,Reported,synthetic
+2015,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,30.0,% of population,Reported,synthetic
+2016,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.4,% of population,Reported,synthetic
+2017,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,31.9,% of population,Estimated,synthetic
+2018,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.2,% of population,Reported,synthetic
+2019,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.7,% of population,Reported,synthetic
+2020,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.9,% of population,Reported,synthetic
+2021,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,34.2,% of population,Reported,synthetic
+2022,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,34.7,% of population,Reported,synthetic
+2023,TZA,Tanzania,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,37.6,% of population,Reported,synthetic
+2000,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1488.0,kg per hectare,Estimated,synthetic
+2001,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1637.0,kg per hectare,Estimated,synthetic
+2002,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1475.0,kg per hectare,Estimated,synthetic
+2003,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1417.0,kg per hectare,Estimated,synthetic
+2004,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1806.0,kg per hectare,Estimated,synthetic
+2005,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1663.0,kg per hectare,Estimated,synthetic
+2006,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1644.0,kg per hectare,Estimated,synthetic
+2007,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1676.0,kg per hectare,Reported,synthetic
+2008,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1550.0,kg per hectare,Reported,synthetic
+2009,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1670.0,kg per hectare,Estimated,synthetic
+2010,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1629.0,kg per hectare,Reported,synthetic
+2011,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1405.0,kg per hectare,Estimated,synthetic
+2012,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1893.0,kg per hectare,Estimated,synthetic
+2013,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1801.0,kg per hectare,Reported,synthetic
+2014,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1849.0,kg per hectare,Reported,synthetic
+2015,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1892.0,kg per hectare,Reported,synthetic
+2016,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1819.0,kg per hectare,Reported,synthetic
+2017,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1894.0,kg per hectare,Reported,synthetic
+2018,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1671.0,kg per hectare,Reported,synthetic
+2019,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1617.0,kg per hectare,Reported,synthetic
+2020,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1678.0,kg per hectare,Reported,synthetic
+2021,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1795.0,kg per hectare,Reported,synthetic
+2022,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1622.0,kg per hectare,Reported,synthetic
+2023,TZA,Tanzania,MAIZE_YIELD,Maize yield,Agriculture,1819.0,kg per hectare,Reported,synthetic
+2000,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,88.2,% gross,Estimated,synthetic
+2001,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.5,% gross,Estimated,synthetic
+2002,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.2,% gross,Estimated,synthetic
+2003,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.1,% gross,Estimated,synthetic
+2004,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,95.9,% gross,Estimated,synthetic
+2005,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,102.8,% gross,Estimated,synthetic
+2006,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,103.0,% gross,Reported,synthetic
+2007,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,103.8,% gross,Reported,synthetic
+2008,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,102.8,% gross,Estimated,synthetic
+2008,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,102.8,% gross,Estimated,synthetic
+2009,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,104.4,% gross,Reported,synthetic
+2010,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,104.9,% gross,Reported,synthetic
+2011,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,110.3,% gross,Reported,synthetic
+2012,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,104.0,% gross,Reported,synthetic
+2013,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.0,% gross,Reported,synthetic
+2014,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,104.0,% gross,Reported,synthetic
+2015,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.2,% gross,Reported,synthetic
+2016,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,112.1,% gross,Reported,synthetic
+2017,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,107.0,% gross,Reported,synthetic
+2018,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,108.4,% gross,Reported,synthetic
+2019,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,110.0,% gross,Reported,synthetic
+2020,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,114.7,% gross,Reported,synthetic
+2021,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,109.9,% gross,Reported,synthetic
+2022,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,112.3,% gross,Reported,synthetic
+2023,TZA,Tanzania,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Reported,synthetic
+2000,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,22.3,% of total population,Estimated,synthetic
+2001,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,22.7,% of total population,Estimated,synthetic
+2001,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,22.7,% of total population,Estimated,synthetic
+2002,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,22.6,% of total population,Estimated,synthetic
+2003,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,23.7,% of total population,Estimated,synthetic
+2004,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,23.7,% of total population,Estimated,synthetic
+2005,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,25.3,% of total population,Reported,synthetic
+2006,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,24.7,% of total population,Reported,synthetic
+2007,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,25.6,% of total population,Reported,synthetic
+2008,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,26.5,% of total population,Reported,synthetic
+2009,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,26.9,% of total population,Reported,synthetic
+2010,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,27.3,% of total population,Reported,synthetic
+2011,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,27.4,% of total population,Reported,synthetic
+2012,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,27.8,% of total population,Estimated,synthetic
+2013,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,28.5,% of total population,Reported,synthetic
+2014,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,28.9,% of total population,Reported,synthetic
+2015,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,29.3,% of total population,Reported,synthetic
+2016,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,29.9,% of total population,Reported,synthetic
+2017,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,30.1,% of total population,Estimated,synthetic
+2018,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Estimated,synthetic
+2019,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,30.7,% of total population,Reported,synthetic
+2020,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,32.2,% of total population,Reported,synthetic
+2021,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,33.0,% of total population,Reported,synthetic
+2022,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,32.8,% of total population,Reported,synthetic
+2023,TZA,Tanzania,URBAN_POP_SHARE,Urban population share,Demographic,33.7,% of total population,Reported,synthetic
+2000,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,67000000.0,persons,Estimated,synthetic
+2001,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,68759708.0,persons,Estimated,synthetic
+2002,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,70387807.0,persons,Estimated,synthetic
+2003,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,72328493.0,persons,Estimated,synthetic
+2004,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,74239381.0,persons,Estimated,synthetic
+2005,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,76274729.0,persons,Estimated,synthetic
+2006,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,78422728.0,persons,Reported,synthetic
+2007,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,80883724.0,persons,Estimated,synthetic
+2008,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,82756159.0,persons,Reported,synthetic
+2009,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,84961420.0,persons,Reported,synthetic
+2010,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,87122872.0,persons,Estimated,synthetic
+2011,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,89318560.0,persons,Reported,synthetic
+2012,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,91875529.0,persons,Estimated,synthetic
+2013,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,94061547.0,persons,Reported,synthetic
+2014,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,96448472.0,persons,Reported,synthetic
+2015,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,99441271.0,persons,Estimated,synthetic
+2016,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,102210689.0,persons,Reported,synthetic
+2017,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,104859744.0,persons,Reported,synthetic
+2018,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,107659053.0,persons,Estimated,synthetic
+2019,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,110325.7,persons,Reported,synthetic
+2020,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,113014356.0,persons,Estimated,synthetic
+2021,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,116009448.0,persons,Estimated,synthetic
+2022,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,118910295.0,persons,Reported,synthetic
+2023,ETH,Ethiopia,POP_TOTAL,Total population,Demographic,122494738.0,persons,Reported,synthetic
+2000,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,170.0,current US$,Estimated,synthetic
+2001,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,179.1,current US$,Estimated,synthetic
+2002,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,195.7,current US$,Estimated,synthetic
+2003,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,205.7,current US$,Estimated,synthetic
+2004,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,218.5,current US$,Estimated,synthetic
+2005,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,231.5,current US$,Reported,synthetic
+2006,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,245.2,current US$,Reported,synthetic
+2007,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,253.4,current US$,Estimated,synthetic
+2008,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,270.3,current US$,Reported,synthetic
+2009,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,304.2,current US$,Reported,synthetic
+2010,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,313.4,current US$,Estimated,synthetic
+2011,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,320.6,current US$,Reported,synthetic
+2012,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,338.5,current US$,Reported,synthetic
+2013,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,332.7,current US$,Reported,synthetic
+2014,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,319.6,current US$,Reported,synthetic
+2015,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,352.2,current US$,Reported,synthetic
+2016,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,371.6,current US$,Reported,synthetic
+2017,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,375.7,current US$,Reported,synthetic
+2018,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,367.2,current US$,Reported,synthetic
+2019,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,425.4,current US$,Reported,synthetic
+2020,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,408.3,current US$,Estimated,synthetic
+2021,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,424.2,current US$,Reported,synthetic
+2022,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,452.9,current US$,Reported,synthetic
+2023,ETH,Ethiopia,GDP_PER_CAPITA,GDP per capita,Economic,491.9,current US$,Reported,synthetic
+2000,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.9,years,Estimated,synthetic
+2001,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.2,years,Estimated,synthetic
+2002,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.7,years,Estimated,synthetic
+2003,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.3,years,Estimated,synthetic
+2004,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.8,years,Estimated,synthetic
+2005,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.8,years,Reported,synthetic
+2006,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.3,years,Reported,synthetic
+2007,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.5,years,Reported,synthetic
+2008,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.1,years,Reported,synthetic
+2009,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,999.0,years,Reported,synthetic
+2010,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.1,years,Reported,synthetic
+2011,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,57.6,years,Reported,synthetic
+2012,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.0,years,Reported,synthetic
+2013,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,58.7,years,Estimated,synthetic
+2014,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.0,years,Reported,synthetic
+2015,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Reported,synthetic
+2016,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,59.3,years,Reported,synthetic
+2017,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.1,years,Reported,synthetic
+2018,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.9,years,Reported,synthetic
+2019,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,60.6,years,Reported,synthetic
+2020,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.2,years,Reported,synthetic
+2021,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.8,years,Reported,synthetic
+2021,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.8,years,Reported,synthetic
+2022,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,61.8,years,Reported,synthetic
+2023,ETH,Ethiopia,LIFE_EXPECTANCY,Life expectancy at birth,Health,62.2,years,Reported,synthetic
+2000,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,5.8,% of population,Estimated,synthetic
+2001,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.9,% of population,Estimated,synthetic
+2002,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,10.1,% of population,Estimated,synthetic
+2003,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.5,% of population,Estimated,synthetic
+2004,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.7,% of population,Estimated,synthetic
+2005,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,17.2,% of population,Estimated,synthetic
+2006,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,19.9,% of population,Estimated,synthetic
+2007,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.9,% of population,Reported,synthetic
+2008,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,23.2,% of population,Estimated,synthetic
+2009,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,22.1,% of population,Estimated,synthetic
+2010,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,24.4,% of population,Reported,synthetic
+2011,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.3,% of population,Estimated,synthetic
+2012,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,27.6,% of population,Reported,synthetic
+2013,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,27.7,% of population,Reported,synthetic
+2014,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,29.2,% of population,Reported,synthetic
+2015,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,28.8,% of population,Reported,synthetic
+2016,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,31.0,% of population,Reported,synthetic
+2017,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.0,% of population,Reported,synthetic
+2018,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.6,% of population,Reported,synthetic
+2019,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,34.4,% of population,Reported,synthetic
+2020,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,35.8,% of population,Reported,synthetic
+2021,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,37.9,% of population,Estimated,synthetic
+2022,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,39.5,% of population,Reported,synthetic
+2023,ETH,Ethiopia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,38.4,% of population,Reported,synthetic
+2000,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2437.0,kg per hectare,Estimated,synthetic
+2000,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2437.0,kg per hectare,Estimated,synthetic
+2001,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1931.0,kg per hectare,Estimated,synthetic
+2002,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1878.0,kg per hectare,Estimated,synthetic
+2003,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1801.0,kg per hectare,Estimated,synthetic
+2004,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1921.0,kg per hectare,Estimated,synthetic
+2004,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1921.0,kg per hectare,Estimated,synthetic
+2005,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2132.0,kg per hectare,Reported,synthetic
+2006,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1871.0,kg per hectare,Reported,synthetic
+2007,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2039.0,kg per hectare,Reported,synthetic
+2008,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2573.0,kg per hectare,Reported,synthetic
+2009,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Reported,synthetic
+2010,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2349.0,kg per hectare,Reported,synthetic
+2011,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,1840.0,kg per hectare,Reported,synthetic
+2012,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2354.0,kg per hectare,Reported,synthetic
+2013,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2715.0,kg per hectare,Reported,synthetic
+2014,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2205.0,kg per hectare,Reported,synthetic
+2015,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2323.0,kg per hectare,Estimated,synthetic
+2016,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2578.0,kg per hectare,Reported,synthetic
+2017,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2516.0,kg per hectare,Reported,synthetic
+2018,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2593.0,kg per hectare,Reported,synthetic
+2019,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2096.0,kg per hectare,Reported,synthetic
+2020,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2265.0,kg per hectare,Reported,synthetic
+2021,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2669.0,kg per hectare,Reported,synthetic
+2022,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2393.0,kg per hectare,Estimated,synthetic
+2023,ETH,Ethiopia,MAIZE_YIELD,Maize yield,Agriculture,2823.0,kg per hectare,Reported,synthetic
+2005,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,75.1,% gross,Estimated,synthetic
+2006,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,81.4,% gross,Reported,synthetic
+2007,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,77.7,% gross,Reported,synthetic
+2008,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,75.4,% gross,Reported,synthetic
+2009,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,83.2,% gross,Reported,synthetic
+2010,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,79.4,% gross,Estimated,synthetic
+2011,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,88.2,% gross,Reported,synthetic
+2012,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,79.0,% gross,Reported,synthetic
+2013,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,81.2,% gross,Reported,synthetic
+2014,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,79.1,% gross,Estimated,synthetic
+2015,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,82.4,% gross,Reported,synthetic
+2016,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,81.2,% gross,Reported,synthetic
+2017,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.8,% gross,Reported,synthetic
+2018,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,85.7,% gross,Reported,synthetic
+2019,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,81.8,% gross,Reported,synthetic
+2020,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,86.1,% gross,Reported,synthetic
+2021,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,82.7,% gross,Reported,synthetic
+2022,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,86.6,% gross,Reported,synthetic
+2023,ETH,Ethiopia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,83.2,% gross,Reported,synthetic
+2000,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,15.1,% of total population,Estimated,synthetic
+2001,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,15.5,% of total population,Estimated,synthetic
+2002,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,15.8,% of total population,Estimated,synthetic
+2003,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,16.1,% of total population,Estimated,synthetic
+2004,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,16.4,% of total population,Estimated,synthetic
+2005,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,16.6,% of total population,Reported,synthetic
+2006,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,17.0,% of total population,Reported,synthetic
+2007,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,17.0,% of total population,Reported,synthetic
+2008,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,17.3,% of total population,Reported,synthetic
+2009,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,17.8,% of total population,Reported,synthetic
+2010,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,18.1,% of total population,Reported,synthetic
+2011,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,17.9,% of total population,Reported,synthetic
+2012,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,18.3,% of total population,Estimated,synthetic
+2013,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,18.8,% of total population,Reported,synthetic
+2014,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,19.2,% of total population,Reported,synthetic
+2015,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,19.6,% of total population,Reported,synthetic
+2016,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,19.9,% of total population,Estimated,synthetic
+2017,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,20.3,% of total population,Reported,synthetic
+2018,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,20.4,% of total population,Reported,synthetic
+2019,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,20.8,% of total population,Reported,synthetic
+2020,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,21.3,% of total population,Estimated,synthetic
+2021,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,21.3,% of total population,Reported,synthetic
+2022,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,21.5,% of total population,Reported,synthetic
+2023,ETH,Ethiopia,URBAN_POP_SHARE,Urban population share,Demographic,22.1,% of total population,Reported,synthetic
+2000,BDI,Burundi,POP_TOTAL,Total population,Demographic,6700000.0,persons,Estimated,synthetic
+2001,BDI,Burundi,POP_TOTAL,Total population,Demographic,6919883.0,persons,Estimated,synthetic
+2002,BDI,Burundi,POP_TOTAL,Total population,Demographic,7159190.0,persons,Estimated,synthetic
+2003,BDI,Burundi,POP_TOTAL,Total population,Demographic,7372935.0,persons,Estimated,synthetic
+2004,BDI,Burundi,POP_TOTAL,Total population,Demographic,7575265.0,persons,Estimated,synthetic
+2005,BDI,Burundi,POP_TOTAL,Total population,Demographic,7829680.0,persons,Reported,synthetic
+2006,BDI,Burundi,POP_TOTAL,Total population,Demographic,8018.9,persons,Reported,synthetic
+2007,BDI,Burundi,POP_TOTAL,Total population,Demographic,8255888.0,persons,Reported,synthetic
+2008,BDI,Burundi,POP_TOTAL,Total population,Demographic,8506127.0,persons,Reported,synthetic
+2009,BDI,Burundi,POP_TOTAL,Total population,Demographic,8763842.0,persons,Reported,synthetic
+2010,BDI,Burundi,POP_TOTAL,Total population,Demographic,8961033.0,persons,Reported,synthetic
+2011,BDI,Burundi,POP_TOTAL,Total population,Demographic,9225809.0,persons,Reported,synthetic
+2012,BDI,Burundi,POP_TOTAL,Total population,Demographic,9503202.0,persons,Reported,synthetic
+2013,BDI,Burundi,POP_TOTAL,Total population,Demographic,9769410.0,persons,Reported,synthetic
+2014,BDI,Burundi,POP_TOTAL,Total population,Demographic,10024033.0,persons,Reported,synthetic
+2015,BDI,Burundi,POP_TOTAL,Total population,Demographic,10328440.0,persons,Estimated,synthetic
+2016,BDI,Burundi,POP_TOTAL,Total population,Demographic,10617114.0,persons,Reported,synthetic
+2017,BDI,Burundi,POP_TOTAL,Total population,Demographic,10905164.0,persons,Reported,synthetic
+2018,BDI,Burundi,POP_TOTAL,Total population,Demographic,11232714.0,persons,Reported,synthetic
+2019,BDI,Burundi,POP_TOTAL,Total population,Demographic,11564880.0,persons,Estimated,synthetic
+2020,BDI,Burundi,POP_TOTAL,Total population,Demographic,11872551.0,persons,Reported,synthetic
+2021,BDI,Burundi,POP_TOTAL,Total population,Demographic,12215917.0,persons,Estimated,synthetic
+2022,BDI,Burundi,POP_TOTAL,Total population,Demographic,12612203.0,persons,Reported,synthetic
+2023,BDI,Burundi,POP_TOTAL,Total population,Demographic,12933161.0,persons,Estimated,synthetic
+2000,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,150.0,current US$,Estimated,synthetic
+2001,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,153.5,current US$,Estimated,synthetic
+2002,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,162.2,current US$,Estimated,synthetic
+2003,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,160.4,current US$,Estimated,synthetic
+2004,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,161.1,current US$,Estimated,synthetic
+2005,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,164.2,current US$,Estimated,synthetic
+2006,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,155.0,current US$,Estimated,synthetic
+2007,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,151.4,current US$,Estimated,synthetic
+2008,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,158.2,current US$,Reported,synthetic
+2009,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,156.2,current US$,Estimated,synthetic
+2010,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,160.8,current US$,Reported,synthetic
+2011,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,153.4,current US$,Estimated,synthetic
+2012,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,158.2,current US$,Reported,synthetic
+2013,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,154.7,current US$,Reported,synthetic
+2014,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,151.5,current US$,Estimated,synthetic
+2015,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,156.4,current US$,Reported,synthetic
+2016,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,153.3,current US$,Reported,synthetic
+2017,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,159.8,current US$,Reported,synthetic
+2018,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,,current US$,Reported,synthetic
+2019,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,165.3,current US$,Reported,synthetic
+2020,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,160.9,current US$,Estimated,synthetic
+2021,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,166.7,current US$,Reported,synthetic
+2022,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,172.0,current US$,Reported,synthetic
+2023,BDI,Burundi,GDP_PER_CAPITA,GDP per capita,Economic,168.1,current US$,Reported,synthetic
+2000,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.0,years,Estimated,synthetic
+2001,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.5,years,Estimated,synthetic
+2002,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.1,years,Estimated,synthetic
+2003,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.4,years,Estimated,synthetic
+2004,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.7,years,Estimated,synthetic
+2005,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.0,years,Reported,synthetic
+2006,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.6,years,Reported,synthetic
+2007,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.1,years,Reported,synthetic
+2008,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.2,years,Reported,synthetic
+2009,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.9,years,Reported,synthetic
+2010,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.3,years,Reported,synthetic
+2011,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.1,years,Reported,synthetic
+2012,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.8,years,Reported,synthetic
+2013,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.2,years,Reported,synthetic
+2014,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,,years,Estimated,synthetic
+2015,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.1,years,Reported,synthetic
+2016,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.2,years,Reported,synthetic
+2017,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.7,years,Reported,synthetic
+2018,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.8,years,Reported,synthetic
+2019,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.5,years,Reported,synthetic
+2020,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.6,years,Reported,synthetic
+2021,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.7,years,Reported,synthetic
+2022,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.0,years,Reported,synthetic
+2023,BDI,Burundi,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.4,years,Reported,synthetic
+2003,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,6.1,% of population,Estimated,synthetic
+2004,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,6.0,% of population,Estimated,synthetic
+2005,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,5.6,% of population,Reported,synthetic
+2006,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,4.7,% of population,Reported,synthetic
+2007,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.0,% of population,Reported,synthetic
+2008,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.9,% of population,Reported,synthetic
+2009,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.4,% of population,Estimated,synthetic
+2010,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,5.2,% of population,Reported,synthetic
+2011,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.4,% of population,Reported,synthetic
+2012,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.8,% of population,Reported,synthetic
+2013,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,9.6,% of population,Reported,synthetic
+2014,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.1,% of population,Reported,synthetic
+2015,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.1,% of population,Estimated,synthetic
+2016,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,6.7,% of population,Reported,synthetic
+2017,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,9.3,% of population,Reported,synthetic
+2018,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.5,% of population,Reported,synthetic
+2019,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.1,% of population,Estimated,synthetic
+2020,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.0,% of population,Reported,synthetic
+2021,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.4,% of population,Reported,synthetic
+2022,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,9.0,% of population,Reported,synthetic
+2023,BDI,Burundi,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.6,% of population,Reported,synthetic
+2000,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1120.0,kg per hectare,Estimated,synthetic
+2001,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1251.0,kg per hectare,Estimated,synthetic
+2002,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,924.0,kg per hectare,Estimated,synthetic
+2003,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Estimated,synthetic
+2004,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1147.0,kg per hectare,Estimated,synthetic
+2005,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1261.0,kg per hectare,Reported,synthetic
+2006,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1257.0,kg per hectare,Estimated,synthetic
+2007,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1584.0,kg per hectare,Reported,synthetic
+2008,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1075.0,kg per hectare,Reported,synthetic
+2009,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Reported,synthetic
+2010,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1262.0,kg per hectare,Reported,synthetic
+2011,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1198.0,kg per hectare,Estimated,synthetic
+2012,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1217.0,kg per hectare,Reported,synthetic
+2013,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1460.0,kg per hectare,Reported,synthetic
+2014,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1275.0,kg per hectare,Estimated,synthetic
+2015,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1316.0,kg per hectare,Estimated,synthetic
+2016,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1321.0,kg per hectare,Estimated,synthetic
+2017,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1310.0,kg per hectare,Reported,synthetic
+2018,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1192.0,kg per hectare,Reported,synthetic
+2019,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1435.0,kg per hectare,Reported,synthetic
+2020,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1143.0,kg per hectare,Reported,synthetic
+2021,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1734.0,kg per hectare,Reported,synthetic
+2022,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1273.0,kg per hectare,Reported,synthetic
+2023,BDI,Burundi,MAIZE_YIELD,Maize yield,Agriculture,1680.0,kg per hectare,Estimated,synthetic
+2000,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,68.4,% gross,Estimated,synthetic
+2001,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,74.9,% gross,Estimated,synthetic
+2002,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,81.1,% gross,Estimated,synthetic
+2003,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.5,% gross,Estimated,synthetic
+2004,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,83.6,% gross,Estimated,synthetic
+2005,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.3,% gross,Reported,synthetic
+2006,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,85.9,% gross,Reported,synthetic
+2007,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,83.8,% gross,Reported,synthetic
+2008,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,86.1,% gross,Reported,synthetic
+2009,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,90.9,% gross,Reported,synthetic
+2010,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,93.2,% gross,Estimated,synthetic
+2011,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Reported,synthetic
+2012,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.3,% gross,Reported,synthetic
+2013,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,91.8,% gross,Reported,synthetic
+2014,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,92.8,% gross,Reported,synthetic
+2015,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,90.1,% gross,Reported,synthetic
+2016,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,97.6,% gross,Reported,synthetic
+2017,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.5,% gross,Reported,synthetic
+2018,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,101.4,% gross,Reported,synthetic
+2019,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,92.9,% gross,Estimated,synthetic
+2020,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.8,% gross,Reported,synthetic
+2021,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.3,% gross,Reported,synthetic
+2022,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.5,% gross,Reported,synthetic
+2023,BDI,Burundi,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.5,% gross,Reported,synthetic
+2000,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,7.6,% of total population,Estimated,synthetic
+2001,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,8.3,% of total population,Estimated,synthetic
+2002,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,7.8,% of total population,Estimated,synthetic
+2003,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,8.2,% of total population,Estimated,synthetic
+2004,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,8.8,% of total population,Estimated,synthetic
+2005,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2006,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,9.9,% of total population,Reported,synthetic
+2007,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2008,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2009,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,10.1,% of total population,Reported,synthetic
+2010,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,10.4,% of total population,Estimated,synthetic
+2011,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,10.3,% of total population,Reported,synthetic
+2012,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,11.5,% of total population,Reported,synthetic
+2013,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,11.3,% of total population,Estimated,synthetic
+2014,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,11.8,% of total population,Reported,synthetic
+2015,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.3,% of total population,Reported,synthetic
+2016,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.3,% of total population,Estimated,synthetic
+2017,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.2,% of total population,Reported,synthetic
+2018,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.5,% of total population,Reported,synthetic
+2018,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.5,% of total population,Reported,synthetic
+2019,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,12.6,% of total population,Reported,synthetic
+2020,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,13.4,% of total population,Reported,synthetic
+2021,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2022,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,13.7,% of total population,Reported,synthetic
+2023,BDI,Burundi,URBAN_POP_SHARE,Urban population share,Demographic,13.9,% of total population,Estimated,synthetic
+2000,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,47000000.0,persons,Estimated,synthetic
+2001,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,48384043.0,persons,Estimated,synthetic
+2002,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,50010442.0,persons,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,,persons,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,53423947.0,persons,Estimated,synthetic
+2005,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,55078253.0,persons,Reported,synthetic
+2006,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,57205649.0,persons,Reported,synthetic
+2007,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,58886055.0,persons,Estimated,synthetic
+2008,COD,"Congo, Dem. Rep.",POP_TOTAL,Total population,Demographic,61257590.0,persons,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,63530692.0,persons,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,63530692.0,persons,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,65273382.0,persons,Reported,synthetic
+2011,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,67542085.0,persons,Reported,synthetic
+2012,COD,DR Congo,POP_TOTAL,Total population,Demographic,69545664.0,persons,Reported,synthetic
+2013,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,72035450.0,persons,Reported,synthetic
+2014,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,,persons,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,76800276.0,persons,Estimated,synthetic
+2016,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,79343829.0,persons,Estimated,synthetic
+2016,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,79343829.0,persons,Estimated,synthetic
+2017,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,82041714.0,persons,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,84808456.0,persons,Reported,synthetic
+2019,COD,"Congo, Dem. Rep.",POP_TOTAL,Total population,Demographic,87570982.0,persons,Reported,synthetic
+2020,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,90280446.0,persons,Reported,synthetic
+2021,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,92944831.0,persons,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,95811939.0,persons,Reported,synthetic
+2023,COD,Democratic Republic of the Congo,POP_TOTAL,Total population,Demographic,99078224.0,persons,Estimated,synthetic
+2000,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,200.0,current US$,Estimated,synthetic
+2001,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,192.4,current US$,Estimated,synthetic
+2002,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,189.3,current US$,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,195.2,current US$,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,202.2,current US$,Estimated,synthetic
+2005,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,215.0,current US$,Reported,synthetic
+2006,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,220.6,current US$,Estimated,synthetic
+2007,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,214.6,current US$,Reported,synthetic
+2008,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,222.0,current US$,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,232.4,current US$,Reported,synthetic
+2010,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,230.9,current US$,Reported,synthetic
+2011,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,243.1,current US$,Reported,synthetic
+2012,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,252.4,current US$,Reported,synthetic
+2013,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,,current US$,Reported,synthetic
+2014,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,271.3,current US$,Reported,synthetic
+2015,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,278.9,current US$,Reported,synthetic
+2016,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,292.6,current US$,Reported,synthetic
+2017,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,280.2,current US$,Reported,synthetic
+2018,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,277.8,current US$,Reported,synthetic
+2019,COD,DR Congo,GDP_PER_CAPITA,GDP per capita,Economic,276.2,current US$,Reported,synthetic
+2020,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,269.8,current US$,Reported,synthetic
+2021,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,,current US$,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,250.8,current US$,Estimated,synthetic
+2023,COD,Democratic Republic of the Congo,GDP_PER_CAPITA,GDP per capita,Economic,254.0,current US$,Reported,synthetic
+2000,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,46.1,years,Estimated,synthetic
+2001,COD,DR Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,46.4,years,Estimated,synthetic
+2002,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.2,years,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.5,years,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.8,years,Estimated,synthetic
+2005,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,48.6,years,Reported,synthetic
+2006,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,48.9,years,Reported,synthetic
+2007,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,49.1,years,Reported,synthetic
+2008,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,49.9,years,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.0,years,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.4,years,Reported,synthetic
+2011,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,50.9,years,Reported,synthetic
+2012,COD,"Congo, Dem. Rep.",LIFE_EXPECTANCY,Life expectancy at birth,Health,52.0,years,Reported,synthetic
+2013,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.8,years,Estimated,synthetic
+2014,COD,DR Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.3,years,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.8,years,Reported,synthetic
+2016,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.2,years,Reported,synthetic
+2017,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.4,years,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.7,years,Estimated,synthetic
+2019,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.2,years,Reported,synthetic
+2020,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.6,years,Reported,synthetic
+2021,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.8,years,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.0,years,Estimated,synthetic
+2023,COD,Democratic Republic of the Congo,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.2,years,Reported,synthetic
+2000,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,6.2,% of population,Estimated,synthetic
+2001,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.3,% of population,Estimated,synthetic
+2002,COD,DR Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.4,% of population,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,7.6,% of population,Estimated,synthetic
+2004,COD,DR Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,8.5,% of population,Estimated,synthetic
+2005,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,9.9,% of population,Reported,synthetic
+2006,COD,"Congo, Dem. Rep.",ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.8,% of population,Reported,synthetic
+2007,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.1,% of population,Reported,synthetic
+2008,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,9.5,% of population,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.5,% of population,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,10.0,% of population,Reported,synthetic
+2011,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,12.1,% of population,Reported,synthetic
+2012,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,10.0,% of population,Reported,synthetic
+2013,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,12.9,% of population,Estimated,synthetic
+2014,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,12.7,% of population,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.3,% of population,Reported,synthetic
+2016,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.0,% of population,Reported,synthetic
+2017,COD,DR Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.6,% of population,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.1,% of population,Estimated,synthetic
+2019,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.6,% of population,Reported,synthetic
+2020,COD,"Congo, Dem. Rep.",ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,,% of population,Estimated,synthetic
+2021,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,15.8,% of population,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.9,% of population,Reported,synthetic
+2023,COD,"Congo, Dem. Rep.",ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.5,% of population,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,1006.0,kg per hectare,Estimated,synthetic
+2005,COD,DR Congo,MAIZE_YIELD,Maize yield,Agriculture,812.0,kg per hectare,Reported,synthetic
+2006,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,837.0,kg per hectare,Reported,synthetic
+2007,COD,DR Congo,MAIZE_YIELD,Maize yield,Agriculture,1159.0,kg per hectare,Reported,synthetic
+2008,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,,kg per hectare,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,814.0,kg per hectare,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,973.0,kg per hectare,Reported,synthetic
+2011,COD,"Congo, Dem. Rep.",MAIZE_YIELD,Maize yield,Agriculture,992.0,kg per hectare,Reported,synthetic
+2012,COD,DR Congo,MAIZE_YIELD,Maize yield,Agriculture,1058.0,kg per hectare,Reported,synthetic
+2013,COD,"Congo, Dem. Rep.",MAIZE_YIELD,Maize yield,Agriculture,993.0,kg per hectare,Reported,synthetic
+2014,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,866.0,kg per hectare,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,898.0,kg per hectare,Reported,synthetic
+2016,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,922.0,kg per hectare,Reported,synthetic
+2017,COD,"Congo, Dem. Rep.",MAIZE_YIELD,Maize yield,Agriculture,1161.0,kg per hectare,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,1075.0,kg per hectare,Reported,synthetic
+2019,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,961.0,kg per hectare,Estimated,synthetic
+2020,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,1027.0,kg per hectare,Estimated,synthetic
+2021,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,1158.0,kg per hectare,Reported,synthetic
+2022,COD,"Congo, Dem. Rep.",MAIZE_YIELD,Maize yield,Agriculture,1122.0,kg per hectare,Reported,synthetic
+2023,COD,Democratic Republic of the Congo,MAIZE_YIELD,Maize yield,Agriculture,886.0,kg per hectare,Reported,synthetic
+2000,COD,DR Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,,% gross,Estimated,synthetic
+2001,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,75.0,% gross,Estimated,synthetic
+2002,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,79.9,% gross,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,79.0,% gross,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,80.2,% gross,Estimated,synthetic
+2005,COD,DR Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.0,% gross,Reported,synthetic
+2006,COD,"Congo, Dem. Rep.",PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.6,% gross,Reported,synthetic
+2007,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,85.4,% gross,Reported,synthetic
+2008,COD,"Congo, Dem. Rep.",PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,915.0,% gross,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.0,% gross,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.2,% gross,Reported,synthetic
+2011,COD,"Congo, Dem. Rep.",PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,88.7,% gross,Reported,synthetic
+2012,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.1,% gross,Reported,synthetic
+2013,COD,"Congo, Dem. Rep.",PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,93.5,% gross,Reported,synthetic
+2014,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,92.0,% gross,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,93.7,% gross,Reported,synthetic
+2016,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,92.6,% gross,Reported,synthetic
+2017,COD,"Congo, Dem. Rep.",PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,90.9,% gross,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,98.6,% gross,Reported,synthetic
+2019,COD,DR Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.2,% gross,Estimated,synthetic
+2020,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.9,% gross,Reported,synthetic
+2021,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.3,% gross,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.2,% gross,Reported,synthetic
+2023,COD,Democratic Republic of the Congo,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.2,% gross,Reported,synthetic
+2000,COD,DR Congo,URBAN_POP_SHARE,Urban population share,Demographic,29.8,% of total population,Estimated,synthetic
+2001,COD,"Congo, Dem. Rep.",URBAN_POP_SHARE,Urban population share,Demographic,30.5,% of total population,Estimated,synthetic
+2002,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,31.2,% of total population,Estimated,synthetic
+2003,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,32.0,% of total population,Estimated,synthetic
+2004,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,32.1,% of total population,Estimated,synthetic
+2005,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,32.5,% of total population,Reported,synthetic
+2006,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,33.0,% of total population,Reported,synthetic
+2007,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,33.5,% of total population,Reported,synthetic
+2008,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,33.7,% of total population,Reported,synthetic
+2009,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,34.9,% of total population,Reported,synthetic
+2010,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,35.5,% of total population,Estimated,synthetic
+2011,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,35.9,% of total population,Reported,synthetic
+2012,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,36.2,% of total population,Reported,synthetic
+2013,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,37.2,% of total population,Reported,synthetic
+2014,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,37.5,% of total population,Reported,synthetic
+2015,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,38.3,% of total population,Reported,synthetic
+2016,COD,DR Congo,URBAN_POP_SHARE,Urban population share,Demographic,39.2,% of total population,Estimated,synthetic
+2017,COD,DR Congo,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2018,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,39.9,% of total population,Reported,synthetic
+2019,COD,"Congo, Dem. Rep.",URBAN_POP_SHARE,Urban population share,Demographic,40.1,% of total population,Reported,synthetic
+2020,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,40.9,% of total population,Reported,synthetic
+2021,COD,"Congo, Dem. Rep.",URBAN_POP_SHARE,Urban population share,Demographic,41.4,% of total population,Reported,synthetic
+2022,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,42.1,% of total population,Reported,synthetic
+2023,COD,Democratic Republic of the Congo,URBAN_POP_SHARE,Urban population share,Demographic,,% of total population,Reported,synthetic
+2000,ZMB,Zambia,POP_TOTAL,Total population,Demographic,10000000.0,persons,Estimated,synthetic
+2001,ZMB,Zambia,POP_TOTAL,Total population,Demographic,10330017.0,persons,Estimated,synthetic
+2002,ZMB,Zambia,POP_TOTAL,Total population,Demographic,10669940.0,persons,Estimated,synthetic
+2003,ZMB,Zambia,POP_TOTAL,Total population,Demographic,10954.9,persons,Estimated,synthetic
+2004,ZMB,Zambia,POP_TOTAL,Total population,Demographic,11256295.0,persons,Estimated,synthetic
+2005,ZMB,Zambia,POP_TOTAL,Total population,Demographic,11552877.0,persons,Reported,synthetic
+2006,ZMB,Zambia,POP_TOTAL,Total population,Demographic,11859934.0,persons,Reported,synthetic
+2007,ZMB,Zambia,POP_TOTAL,Total population,Demographic,12237880.0,persons,Reported,synthetic
+2008,ZMB,Zambia,POP_TOTAL,Total population,Demographic,12619961.0,persons,Estimated,synthetic
+2009,ZMB,Zambia,POP_TOTAL,Total population,Demographic,12957402.0,persons,Reported,synthetic
+2010,ZMB,Zambia,POP_TOTAL,Total population,Demographic,13280795.0,persons,Reported,synthetic
+2011,ZMB,Zambia,POP_TOTAL,Total population,Demographic,13676435.0,persons,Estimated,synthetic
+2012,ZMB,Zambia,POP_TOTAL,Total population,Demographic,14050606.0,persons,Estimated,synthetic
+2013,ZMB,Zambia,POP_TOTAL,Total population,Demographic,14460864.0,persons,Reported,synthetic
+2013,ZMB,Zambia,POP_TOTAL,Total population,Demographic,14460864.0,persons,Reported,synthetic
+2014,ZMB,Zambia,POP_TOTAL,Total population,Demographic,14863964.0,persons,Reported,synthetic
+2015,ZMB,Zambia,POP_TOTAL,Total population,Demographic,15337693.0,persons,Reported,synthetic
+2016,ZMB,Zambia,POP_TOTAL,Total population,Demographic,15740331.0,persons,Estimated,synthetic
+2017,ZMB,Zambia,POP_TOTAL,Total population,Demographic,16237786.0,persons,Reported,synthetic
+2018,ZMB,Zambia,POP_TOTAL,Total population,Demographic,16653920.0,persons,Reported,synthetic
+2019,ZMB,Zambia,POP_TOTAL,Total population,Demographic,17026309.0,persons,Reported,synthetic
+2020,ZMB,Zambia,POP_TOTAL,Total population,Demographic,17461512.0,persons,Reported,synthetic
+2021,ZMB,Zambia,POP_TOTAL,Total population,Demographic,18002581.0,persons,Reported,synthetic
+2022,ZMB,Zambia,POP_TOTAL,Total population,Demographic,18522735.0,persons,Reported,synthetic
+2023,ZMB,Zambia,POP_TOTAL,Total population,Demographic,18947392.0,persons,Reported,synthetic
+2000,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,400.0,current US$,Estimated,synthetic
+2001,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,403.9,current US$,Estimated,synthetic
+2002,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,404.3,current US$,Estimated,synthetic
+2003,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,445.5,current US$,Estimated,synthetic
+2004,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,475.3,current US$,Estimated,synthetic
+2005,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,460.1,current US$,Reported,synthetic
+2006,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,456.5,current US$,Reported,synthetic
+2007,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,482.7,current US$,Reported,synthetic
+2008,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,513.4,current US$,Reported,synthetic
+2009,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,538.8,current US$,Reported,synthetic
+2010,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,,current US$,Reported,synthetic
+2011,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,604.4,current US$,Reported,synthetic
+2012,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,602.0,current US$,Reported,synthetic
+2013,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,648.2,current US$,Reported,synthetic
+2014,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,656.0,current US$,Estimated,synthetic
+2015,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,739.3,current US$,Reported,synthetic
+2016,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,785.7,current US$,Estimated,synthetic
+2017,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,839.7,current US$,Reported,synthetic
+2018,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,847.7,current US$,Reported,synthetic
+2019,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,881.3,current US$,Reported,synthetic
+2020,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,879.9,current US$,Reported,synthetic
+2021,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,868.8,current US$,Reported,synthetic
+2022,ZMB,Zambia,GDP_PER_CAPITA,GDP per capita,Economic,856.5,current US$,Reported,synthetic
+2000,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,44.1,years,Estimated,synthetic
+2001,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,44.8,years,Estimated,synthetic
+2002,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,45.4,years,Estimated,synthetic
+2003,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,45.6,years,Estimated,synthetic
+2004,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,46.8,years,Estimated,synthetic
+2005,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,47.3,years,Reported,synthetic
+2006,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.0,years,Reported,synthetic
+2007,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.5,years,Reported,synthetic
+2008,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,48.6,years,Reported,synthetic
+2009,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,49.6,years,Reported,synthetic
+2010,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.0,years,Reported,synthetic
+2011,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.7,years,Reported,synthetic
+2012,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,50.9,years,Reported,synthetic
+2013,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,51.6,years,Reported,synthetic
+2014,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.0,years,Reported,synthetic
+2015,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,52.4,years,Reported,synthetic
+2016,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.0,years,Reported,synthetic
+2017,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,53.6,years,Estimated,synthetic
+2018,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.0,years,Reported,synthetic
+2019,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,54.3,years,Reported,synthetic
+2020,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.0,years,Reported,synthetic
+2021,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.1,years,Estimated,synthetic
+2022,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,55.7,years,Reported,synthetic
+2023,ZMB,Zambia,LIFE_EXPECTANCY,Life expectancy at birth,Health,56.2,years,Reported,synthetic
+2000,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,11.6,% of population,Estimated,synthetic
+2001,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,14.4,% of population,Estimated,synthetic
+2002,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,15.1,% of population,Estimated,synthetic
+2003,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,16.0,% of population,Estimated,synthetic
+2004,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,13.9,% of population,Estimated,synthetic
+2005,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.5,% of population,Reported,synthetic
+2006,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,18.6,% of population,Estimated,synthetic
+2007,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,19.3,% of population,Reported,synthetic
+2008,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,20.6,% of population,Reported,synthetic
+2009,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,22.2,% of population,Reported,synthetic
+2010,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,23.7,% of population,Reported,synthetic
+2011,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,24.1,% of population,Reported,synthetic
+2012,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.9,% of population,Reported,synthetic
+2013,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,24.5,% of population,Reported,synthetic
+2014,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,25.8,% of population,Reported,synthetic
+2015,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,24.6,% of population,Reported,synthetic
+2016,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,28.3,% of population,Reported,synthetic
+2017,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,27.6,% of population,Reported,synthetic
+2018,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,27.6,% of population,Reported,synthetic
+2019,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,28.9,% of population,Reported,synthetic
+2020,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,32.0,% of population,Reported,synthetic
+2021,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.1,% of population,Reported,synthetic
+2022,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,30.4,% of population,Reported,synthetic
+2023,ZMB,Zambia,ELECTRICITY_ACCESS,Population with access to electricity,Infrastructure,33.2,% of population,Estimated,synthetic
+2000,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2337.0,kg per hectare,Estimated,synthetic
+2001,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2067.0,kg per hectare,Estimated,synthetic
+2002,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2093.0,kg per hectare,Estimated,synthetic
+2003,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2491.0,kg per hectare,Estimated,synthetic
+2004,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,1767.0,kg per hectare,Estimated,synthetic
+2005,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2522.0,kg per hectare,Reported,synthetic
+2006,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2159.0,kg per hectare,Reported,synthetic
+2007,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2348.0,kg per hectare,Reported,synthetic
+2008,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,1925.0,kg per hectare,Reported,synthetic
+2009,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2167.0,kg per hectare,Reported,synthetic
+2010,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2418.0,kg per hectare,Reported,synthetic
+2011,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,1952.0,kg per hectare,Reported,synthetic
+2012,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2665.0,kg per hectare,Reported,synthetic
+2013,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2365.0,kg per hectare,Estimated,synthetic
+2014,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2479.0,kg per hectare,Reported,synthetic
+2015,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2803.0,kg per hectare,Reported,synthetic
+2016,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2540.0,kg per hectare,Reported,synthetic
+2017,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2306.0,kg per hectare,Reported,synthetic
+2018,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2751.0,kg per hectare,Reported,synthetic
+2019,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2342.0,kg per hectare,Reported,synthetic
+2020,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2339.0,kg per hectare,Reported,synthetic
+2021,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2577.0,kg per hectare,Reported,synthetic
+2022,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,3242.0,kg per hectare,Estimated,synthetic
+2023,ZMB,Zambia,MAIZE_YIELD,Maize yield,Agriculture,2723.0,kg per hectare,Reported,synthetic
+2000,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,73.3,% gross,Estimated,synthetic
+2001,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,80.3,% gross,Estimated,synthetic
+2002,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.9,% gross,Estimated,synthetic
+2003,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,84.3,% gross,Estimated,synthetic
+2004,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,89.7,% gross,Estimated,synthetic
+2005,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,90.3,% gross,Reported,synthetic
+2006,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,94.5,% gross,Reported,synthetic
+2007,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,85.8,% gross,Reported,synthetic
+2008,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,90.5,% gross,Reported,synthetic
+2009,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,92.5,% gross,Estimated,synthetic
+2010,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,97.3,% gross,Reported,synthetic
+2011,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,96.5,% gross,Reported,synthetic
+2012,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,95.4,% gross,Reported,synthetic
+2013,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,91.8,% gross,Reported,synthetic
+2014,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,95.5,% gross,Reported,synthetic
+2015,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,93.5,% gross,Reported,synthetic
+2016,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,101.7,% gross,Reported,synthetic
+2017,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,95.7,% gross,Reported,synthetic
+2018,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,98.3,% gross,Reported,synthetic
+2019,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,97.7,% gross,Reported,synthetic
+2020,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,99.5,% gross,Reported,synthetic
+2021,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,99.1,% gross,Estimated,synthetic
+2022,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,104.6,% gross,Reported,synthetic
+2023,ZMB,Zambia,PRIMARY_ENROLLMENT,Primary school gross enrollment ratio,Education,100.6,% gross,Reported,synthetic
+2000,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,35.6,% of total population,Estimated,synthetic
+2001,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,35.0,% of total population,Estimated,synthetic
+2002,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,35.8,% of total population,Estimated,synthetic
+2003,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,35.9,% of total population,Estimated,synthetic
+2004,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.0,% of total population,Estimated,synthetic
+2005,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,35.9,% of total population,Reported,synthetic
+2006,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.5,% of total population,Reported,synthetic
+2007,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.6,% of total population,Reported,synthetic
+2008,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.5,% of total population,Reported,synthetic
+2009,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.8,% of total population,Estimated,synthetic
+2010,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,36.5,% of total population,Reported,synthetic
+2011,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,37.6,% of total population,Reported,synthetic
+2012,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,37.4,% of total population,Reported,synthetic
+2013,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,37.4,% of total population,Reported,synthetic
+2014,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.2,% of total population,Reported,synthetic
+2015,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,37.8,% of total population,Reported,synthetic
+2016,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.0,% of total population,Estimated,synthetic
+2017,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.6,% of total population,Reported,synthetic
+2018,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.1,% of total population,Reported,synthetic
+2019,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.3,% of total population,Reported,synthetic
+2020,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.7,% of total population,Estimated,synthetic
+2021,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,38.8,% of total population,Reported,synthetic
+2022,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,39.2,% of total population,Reported,synthetic
+2023,ZMB,Zambia,URBAN_POP_SHARE,Urban population share,Demographic,39.8,% of total population,Reported,synthetic
